@@ -5,31 +5,54 @@
   Jurre-Jan Smit  ·  Netherlands  ·  poolsuite.partners
 
 
-   ┌──────┬─────┬───────┬───────────┬─────────┬─────────┬──────────┬─────────┬───────┐      page 6 / 9
- <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=simsync">◂</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=home">home</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=cli">cli</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=atlas">atlas</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=framelink">framelink</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=simsync">simsync</a> │ systems │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=projects">projects</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=raycast">raycast</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=forks">forks</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=projects">▸</a>
-───┴──────┴─────┴───────┴───────────┴─────────┘         └──────────┴─────────┴───────┴────────────────
+   ┌──────┬─────┬───────┬───────────┬─────────┬─────────┬──────────┬─────────┬───────┐      page 3 / 9
+ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=cli">◂</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=home">home</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=cli">cli</a> │ atlas │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=framelink">framelink</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=simsync">simsync</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=systems">systems</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=projects">projects</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=raycast">raycast</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=forks">forks</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=framelink">▸</a>
+───┴──────┴─────┘       └───────────┴─────────┴─────────┴──────────┴─────────┴───────┴────────────────
 
 
 
-  SYSTEMS  ───────────────────────────────────────────────────────────────────────────────────────────
+  ATLAS  ─────────────────────────────────────────────────────────────────────────────────────────────
 
-  The bigger multi-repo work — VR streaming, sim racing, print pipelines, admin platforms.
-  All private, so described rather than linked.
+             __  __                       _      __            
+      ____ _/ /_/ /___ ______      ____  (_)____/ /_____  _____
+     / __ `/ __/ / __ `/ ___/_____/ __ \/ / ___/ //_/ _ \/ ___/
+    / /_/ / /_/ / /_/ (__  )_____/ /_/ / / /__/ ,< /  __/ /    
+    \__,_/\__/_/\__,_/____/     / .___/_/\___/_/|_|\___/_/     
+                               /_/                              
 
-   frameclarity                     Per-game Quest optimizer over ADB: Rust core, Tauri, APK
-   quest-link-bridge                Meta Quest Link (XRSP) protocol RE, bridged into SteamVR
-   acc-native-server                The ACC dedicated server, reverse-engineered and rebuilt in Rust
-   beamng-mcp                       Drive, tune and sense BeamNG.drive from any MCP client
-   wallgen                          Wallpaper print pipeline: wall segmentation to press-ready art
-   schakelwerk                      Field admin: a deterministic hour engine on an append-only log
-   capture-resistance               Screen-capture detection, deterrence and attribution in-browser
-   geluid                           Multi-device mic ingest with a live waveform viewer
-   dia-tts-api                      Nari Labs Dia 1.6B wrapped as a LAN text-to-speech service
+    find.  pick.  go.
+
+
+  One scanner, four front ends. atlas-api walks the development folder and types every project
+  it finds — framework, runner, git state, scripts, deploy target, beads issues — then caches
+  the graph. A Rust TUI, a Raycast extension, a global CLI and a watchdog all read those same
+  shapes, so an action is declared once in a shared registry and turns up everywhere. Twenty-
+  five actions, fifteen daemons, one vocabulary, types kept byte-identical across consumers.
+
+                             ~/Documents/development
+                                        │
+                                        ▼
+                                  ┌───────────┐
+                                  │ atlas-api │    :47891  ·  scans, types, caches the graph
+                                  └─────┬─────┘    .atlas-cache.json  ·  60s TTL, revalidating
+                                        │
+             ┌──────────────────┬───────┴────────┬─────────────────┐
+             ▼                  ▼                ▼                 ▼
+       atlas-picker       atlas-browser      atlas-cli      atlas-watchdog
+         Rust TUI            Raycast          `atlas`           launchd
+
+
+   <a href="https://github.com/doublej/atlas-api">atlas-api</a>                        Scanner, cache and project graph — SvelteKit on :47891
+   <a href="https://github.com/doublej/atlas-cli">atlas-cli</a>                        The global `atlas`: tree, scan, pick, open, ports, new
+   <a href="https://github.com/doublej/atlas-picker">atlas-picker</a>                     Rust TUI — iocraft and Nucleo, reads the cache directly
+   <a href="https://github.com/doublej/atlas-browser">atlas-browser</a>                    Raycast: browse, filter and act on any project
+   <a href="https://github.com/doublej/atlas-watchdog">atlas-watchdog</a>                   Polls the API and restarts it through launchctl
 
   RECENT  ────────────────────────────────────────────────────────────────────────────────────────────
 
   The last 20 turns, as of the build that produced this page.
 
+   atlas           2026-12-14 02:13    projects        2026-11-25 10:20
    systems         2026-12-14 02:13    cli             2026-11-25 01:58
    atlas           2026-12-05 18:10    projects        2026-11-25 01:41
    cli             2026-12-03 19:52    raycast         2026-11-25 01:40
@@ -39,11 +62,10 @@
    forks           2026-11-25 18:10    systems         2026-11-22 08:54
    framelink       2026-11-25 16:03    atlas           2026-11-22 08:13
    simsync         2026-11-25 12:28    simsync         2026-11-22 07:48
-   projects        2026-11-25 10:20    framelink       2026-11-22 06:47
 
 
 </pre>
 
 ![](https://umami-inky-two.vercel.app/p/QL68zROQG)
 
-<!-- nav:page=systems -->
+<!-- nav:page=atlas -->
