@@ -5,32 +5,66 @@
   Jurre-Jan Smit  ·  Netherlands  ·  poolsuite.partners
 
 
-   ┌──────┬─────┬───────┬───────────┬─────────┬─────────┬──────────┬─────────┬───────┐      page 9 / 9
- <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=raycast">◂</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=home">home</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=cli">cli</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=atlas">atlas</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=framelink">framelink</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=simsync">simsync</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=systems">systems</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=projects">projects</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=raycast">raycast</a> │ forks │  
-───┴──────┴─────┴───────┴───────────┴─────────┴─────────┴──────────┴─────────┘       └────────────────
+   ┌──────┬─────┬───────┬───────────┬─────────┬─────────┬──────────┬─────────┬───────┐      page 2 / 9
+ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=home">◂</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=home">home</a> │ cli │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=atlas">atlas</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=framelink">framelink</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=simsync">simsync</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=systems">systems</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=projects">projects</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=raycast">raycast</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=forks">forks</a> │ <a href="https://doublej-nav.jurrejan-e26.workers.dev/?p=atlas">▸</a>
+───┴──────┘     └───────┴───────────┴─────────┴─────────┴──────────┴─────────┴───────┴────────────────
 
 
 
-  FORKS  ─────────────────────────────────────────────────────────────────────────────────────────────
+  CLI TOOLS  ─────────────────────────────────────────────────────────────────────────────────────────
 
-  Other people's work that I run, patched to taste. Credit upstream.
+  Everything I drive from a terminal. Linked names are public repos;
+  plain names live in private repos and are described here instead.
 
-   <a href="https://github.com/doublej/cui">cui</a>                              Web UI for Claude Code agents, ported to the Agent SDK
-   <a href="https://github.com/doublej/poolsuite-cli">poolsuite-cli</a>                    Poolsuite FM in the terminal
-   <a href="https://github.com/doublej/mcpick">mcpick</a>                           CLI for dynamically managing MCP server configurations
-   <a href="https://github.com/doublej/whatsapp-mcp-ts">whatsapp-mcp-ts</a>                  WhatsApp MCP server (TypeScript / Baileys)
-   <a href="https://github.com/doublej/Gmail-MCP-Server">Gmail-MCP-Server</a>                 Gmail MCP server with auto authentication
-   <a href="https://github.com/doublej/portainer-mcp">portainer-mcp</a>                    Portainer MCP server
-   <a href="https://github.com/doublej/libgen-downloader">libgen-downloader</a>                Search and download ebooks from libgen in a TUI
-   <a href="https://github.com/doublej/npo-dl-webui">npo-dl-webui</a>                     NPO Start download tool with a web UI
-   <a href="https://github.com/doublej/globe">globe</a>                            Interactive ASCII globe generator
-   <a href="https://github.com/doublej/cookiecutter-uv">cookiecutter-uv</a>                  Modern cookiecutter template for Python projects using uv
-   <a href="https://github.com/doublej/comfy-ui">comfy-ui</a>                         ComfyUI node system for running plain Python functions
+   agents, terminal & workflow  ······································································
+
+   $ <a href="https://github.com/doublej/ccom">ccom</a>                           Plain English to a shell command, shown before it runs
+   $ <a href="https://github.com/doublej/bpr">bpr</a>                            Beeper CLI for agents: stable ids, JSON when piped, prime
+   $ <a href="https://github.com/doublej/strandkanban">strand</a>                         One command opens a Kanban board over your beads issues
+   $ <a href="https://github.com/doublej/reminders-beads-bridge">rbridge</a>                        Drive beads, agent sessions and Claude tabs from Apple Reminders
+   $ <a href="https://github.com/doublej/claude-verbs-cli">claude-verbs</a>                   Install themed spinner verb sets into Claude Code
+   $ cav                            Supervisor TUI coordinating several Claude Code agents
+   $ gh-inbox                       Relevance-filtered GitHub issue and PR triage
+
+   machines & environment  ···········································································
+
+   $ <a href="https://github.com/doublej/onenv">onenv</a>                          1Password-backed env vars with an agent-friendly CLI
+   $ <a href="https://github.com/doublej/nordvpn-cli-macos">nordvpn</a>                        NordVPN over WireGuard on macOS, CLI plus TUI
+   $ cdy                            Reverse proxies, static sites and certs on the NAS, over SSH
+   $ qnap-cli                       QNAP NAS services, storage, files, power and users
+   $ hn                             Work on other machines on the LAN as if they were local
+   $ rig                            YAML control plane for a VR sim-racing PC (CLI, API, VR UI)
+   $ swcache                        List and delete stale Chrome service-worker caches
+
+   media & files  ····················································································
+
+   $ <a href="https://github.com/doublej/shazam-export">shazam-export</a>                  Export Shazam history to CSV, JSON, GeoJSON, GPX, KML, HTML
+   $ <a href="https://github.com/doublej/ss-image-processor">c4d2pixi</a>                       Batch image-sequence processing for VFX and 3D pipelines
+   $ kfcut                          Keyframe-aware video cutting with no re-encode, plus ASR
+   $ micstream                      Turn phones into wireless mics for the Mac over the LAN
+   $ rotary                         The DJ's operating system: crawl, enrich, query and mix crates
+
+   data & scraping  ··················································································
+
+   $ <a href="https://github.com/doublej/flt">flt</a>                            Flight search, price-by-date comparison and trip export
+   $ <a href="https://github.com/doublej/marktplaats">marktplaats</a>                    Marktplaats scraper library with CLI, MCP server and UI
+   $ <a href="https://github.com/doublej/snail-mail-parser">snail-mail</a>                     Parse physical mail with an LLM and manage it like email
+   $ umami                          Agent-first CLI for Umami analytics
+   $ fin                            Aggregate bank and broker balances and transactions locally
+   $ fb-scrape                      Facebook group scraper with CLI, API and web UI
+
+   debug & devices  ··················································································
+
+   $ <a href="https://github.com/doublej/pixi-devtools-cli">pixi-debug</a>                     Debug PixiJS apps over the Chrome DevTools Protocol
+   $ <a href="https://github.com/doublej/sagemcom-mcp">sagemcom-cli</a>                   Open and close router ports from the shell or an LLM
+   $ soundlink                      BLE test kit for SoundLink Max: scan, GATT, firmware
+   $ simstew                        Voice assistant for VR sim racing
 
   RECENT  ────────────────────────────────────────────────────────────────────────────────────────────
 
   The last 20 turns, as of the build that produced this page.
 
+   cli             2027-01-02 02:16    atlas           2026-12-28 01:45
    forks           2027-01-02 01:54    cli             2026-12-14 02:14
    atlas           2027-01-01 23:59    atlas           2026-12-14 02:13
    systems         2027-01-01 23:16    systems         2026-12-14 02:13
@@ -40,11 +74,10 @@
    systems         2026-12-29 15:42    cli             2026-11-26 01:25
    cli             2026-12-29 09:08    atlas           2026-11-25 20:29
    framelink       2026-12-28 01:45    forks           2026-11-25 18:10
-   atlas           2026-12-28 01:45    framelink       2026-11-25 16:03
 
 
 </pre>
 
 ![](https://umami-inky-two.vercel.app/p/QL68zROQG)
 
-<!-- nav:page=forks -->
+<!-- nav:page=cli -->
